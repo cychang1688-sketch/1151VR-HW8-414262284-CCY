@@ -19,6 +19,7 @@ public static class CloudSceneBuilder
     {
         Directory.CreateDirectory("Assets/Scenes");
         Directory.CreateDirectory(Generated);
+        EditorSettings.defaultBehaviorMode=EditorBehaviorMode.Mode2D;
         AssetDatabase.Refresh();
         foreach(string file in Directory.GetFiles("Assets/Art","*.png"))
         {
